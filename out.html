@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Ipe Midnight</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+    /* CSS for syntax highlighting */
+    html { -webkit-text-size-adjust: 100%; }
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { color: #008000; } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { color: #008000; font-weight: bold; } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+  </style>
+  <link rel="stylesheet" href="extra/md_ipe_midnight.css" />
+  <link rel="stylesheet" href="extra/hl_ipe_midnight.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Ipe Midnight</h1>
+</header>
+<h1 id="lain-dark-theme-nvim">Lain Dark Theme Nvim</h1>
+<p><strong>A comfy dark Neovim color scheme.</strong></p>
+<p><a href="https://neovim.io/"><img src=".assets/neovim.svg"
+alt="v0.13.0" /></a><em><a href="mailto:eduardotcampos@hotmail.com"><img
+src=".assets/email.svg" alt="Email-Me" /></a></em><a
+href="https://opensource.org/license/bsd-3-clause-open-mpi"><img
+src=".assets/license.svg" alt="License" /></a></p>
+<blockquote>
+<p>[!WARNING] Dark only colorscheme!</p>
+</blockquote>
+<figure>
+<img src="./.assets/laindark_example.png" alt="lain-dark.nvim" />
+<figcaption aria-hidden="true">lain-dark.nvim</figcaption>
+</figure>
+<table>
+<tr>
+<td align="center">
+<strong>Default</strong><br> <img src=".assets/laindark_example.png"
+           alt="Ipe Midnight default variant" width="100%">
+</td>
+<td align="center">
+<strong>Soft</strong><br> <img src=".assets/laindark-soft_example.png"
+           alt="Ipe Midnight soft variant" width="100%">
+</td>
+<td align="center">
+<strong>Cold</strong><br> <img src=".assets/laindark-cold_example.png"
+           alt="Ipe Midnight cold variant" width="100%">
+</td>
+</tr>
+</table>
+<ol type="1">
+<li><p><a href="#requirements">Requirements</a></p></li>
+<li><p><a href="#installation">Installation</a></p></li>
+<li><p><a href="#usage">Usage</a></p>
+<p>3.1 <a href="#variants">Variants</a></p></li>
+<li><p><a href="#configuration">Configuration</a></p></li>
+<li><p><a href="#commands">Commands</a></p></li>
+<li><p><a href="#lua-api">Lua API</a></p></li>
+<li><p><a href="#plugins">Plugins</a></p></li>
+<li><p><a href="#color-palettes">Color Palettes</a></p></li>
+<li><p><a href="#extras">Extras</a></p></li>
+<li><p><a href="#development">Development</a></p></li>
+</ol>
+<h2 id="requirements">Requirements</h2>
+<ul>
+<li>Neovim &gt;= <code>0.8.0</code></li>
+<li>A <code>termguicolors</code> capable terminal</li>
+</ul>
+<p>Everything below is also available offline, through
+<code>:help laindark</code>.</p>
+<h2 id="installation">Installation</h2>
+<p><strong>Install via preferred package manager</strong></p>
+<p><strong><a
+href="https://github.com/junegunn/vim-plug">Vim-plug</a></strong></p>
+<pre class="vim"><code>Plug &quot;eduardotlc/lain-dark.nvim&quot;</code></pre>
+<p><strong><a
+href="https://github.com/wbthomason/packer.nvim">Packer</a></strong></p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>use <span class="st">&quot;eduardotlc/lain-dark.nvim&quot;</span></span></code></pre></div>
+<h2 id="usage">Usage</h2>
+<p><strong>Lua</strong></p>
+<p>add to your <code>init.lua</code></p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="va">vim</span><span class="op">.</span><span class="va">api</span><span class="op">.</span>nvim_command<span class="op">(</span><span class="st">&quot;silent! colorscheme laindark&quot;</span><span class="op">)</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="co">-- or</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co">-- vim.api.nvim_command(&quot;silent! colorscheme laindark-soft&quot;)</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co">-- or</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="co">-- vim.api.nvim_command(&quot;silent! colorscheme laindark-cold&quot;)</span></span></code></pre></div>
+<p><strong>Vim script</strong></p>
+<p>add to your <code>init.vim</code></p>
+<pre class="vim"><code>colorscheme laindark
+&quot; or
+&quot; colorscheme laindark-soft
+&quot; or
+&quot; colorscheme laindark-cold</code></pre>
+<h3 id="variants">Variants</h3>
+<p>Variants <em>laindark-soft</em> and <em>laindark-cold</em> can be set
+either by colorscheme name:</p>
+<pre class="vim"><code>colorscheme laindark-cold</code></pre>
+<p>or by configuration:</p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">ipe</span> <span class="op">=</span> <span class="fu">require</span><span class="op">(</span><span class="st">&quot;laindark&quot;</span><span class="op">)</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="va">ipe</span><span class="op">.</span>setup<span class="op">({</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  <span class="va">variant</span> <span class="op">=</span> <span class="st">&quot;cold&quot;</span><span class="op">,</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="op">})</span></span></code></pre></div>
+<h2 id="configuration">Configuration</h2>
+<p>Only needed if you want to change any default config, in which case,
+you add only the part corresponding to this config, of the setup
+below.</p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 27%" />
+<col style="width: 10%" />
+<col style="width: 40%" />
+</colgroup>
+<thead>
+<tr>
+<th>Config</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>show_end_of_buffer</td>
+<td><code>boolean</code></td>
+<td>false</td>
+<td>show the <code>~</code> past the last line</td>
+</tr>
+<tr>
+<td>transparent_bg</td>
+<td><code>boolean</code></td>
+<td>false</td>
+<td>clear the editor background</td>
+</tr>
+<tr>
+<td>dim_inactive</td>
+<td><code>boolean</code></td>
+<td>false</td>
+<td>darken windows without the cursor</td>
+</tr>
+<tr>
+<td>terminal_colors</td>
+<td><code>boolean</code></td>
+<td>true</td>
+<td>export the palette to <code>:terminal</code></td>
+</tr>
+<tr>
+<td>sync_terminal_bg</td>
+<td><code>boolean</code></td>
+<td>nil</td>
+<td>sync the host terminal background</td>
+</tr>
+<tr>
+<td>italic_comment</td>
+<td><code>boolean</code></td>
+<td>false</td>
+<td>alias for <code>styles.comments.italic</code></td>
+</tr>
+<tr>
+<td>lualine_bg_color</td>
+<td><code>string</code></td>
+<td>nil</td>
+<td>lualine <code>b</code>/<code>c</code>/<code>x</code> background</td>
+</tr>
+<tr>
+<td>styles</td>
+<td><code>table</code></td>
+<td>{}</td>
+<td>extra attributes per group family</td>
+</tr>
+<tr>
+<td>colors</td>
+<td><code>table</code></td>
+<td>nil</td>
+<td>palette overrides, may be partial</td>
+</tr>
+<tr>
+<td>overrides</td>
+<td><code>table</code> / <code>function</code></td>
+<td>{}</td>
+<td>highlight groups applied last</td>
+</tr>
+<tr>
+<td>variant</td>
+<td>“default”/“soft”/“cold”</td>
+<td>“default”</td>
+<td>which palette to load</td>
+</tr>
+</tbody>
+</table>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">lain</span> <span class="op">=</span> <span class="fu">require</span><span class="op">(</span><span class="st">&quot;laindark&quot;</span><span class="op">)</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>setup<span class="op">({</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- show the &#39;~&#39; characters after the end of buffers</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="va">show_end_of_buffer</span> <span class="op">=</span> <span class="kw">true</span><span class="op">,</span> <span class="co">-- default false</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- use transparent background</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>  <span class="va">transparent_bg</span> <span class="op">=</span> <span class="kw">true</span><span class="op">,</span> <span class="co">-- default false</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- darken windows that do not hold the cursor</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>  <span class="va">dim_inactive</span> <span class="op">=</span> <span class="kw">true</span><span class="op">,</span> <span class="co">-- default false</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- export the palette as the builtin terminal colors</span></span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>  <span class="va">terminal_colors</span> <span class="op">=</span> <span class="kw">true</span><span class="op">,</span> <span class="co">-- default true</span></span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- sync the host terminal background, follows transparent_bg when unset</span></span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>  <span class="va">sync_terminal_bg</span> <span class="op">=</span> <span class="kw">nil</span><span class="op">,</span> <span class="co">-- default nil</span></span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- set custom lualine background color</span></span>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>  <span class="va">lualine_bg_color</span> <span class="op">=</span> <span class="st">&quot;#44475a&quot;</span><span class="op">,</span> <span class="co">-- default nil</span></span>
+<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- set italic comment</span></span>
+<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a>  <span class="va">italic_comment</span> <span class="op">=</span> <span class="kw">true</span><span class="op">,</span> <span class="co">-- default false</span></span>
+<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- extra attributes merged into whole families of groups</span></span>
+<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a>  <span class="va">styles</span> <span class="op">=</span> <span class="op">{</span></span>
+<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a>    <span class="va">comments</span> <span class="op">=</span> <span class="op">{</span> <span class="va">italic</span> <span class="op">=</span> <span class="kw">true</span> <span class="op">},</span></span>
+<span id="cb7-27"><a href="#cb7-27" aria-hidden="true" tabindex="-1"></a>    <span class="va">keywords</span> <span class="op">=</span> <span class="op">{</span> <span class="va">italic</span> <span class="op">=</span> <span class="kw">true</span> <span class="op">},</span></span>
+<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a>    <span class="va">functions</span> <span class="op">=</span> <span class="op">{</span> <span class="va">bold</span> <span class="op">=</span> <span class="kw">true</span> <span class="op">},</span></span>
+<span id="cb7-29"><a href="#cb7-29" aria-hidden="true" tabindex="-1"></a>    <span class="va">variables</span> <span class="op">=</span> <span class="op">{},</span></span>
+<span id="cb7-30"><a href="#cb7-30" aria-hidden="true" tabindex="-1"></a>    <span class="va">types</span> <span class="op">=</span> <span class="op">{},</span></span>
+<span id="cb7-31"><a href="#cb7-31" aria-hidden="true" tabindex="-1"></a>    <span class="va">strings</span> <span class="op">=</span> <span class="op">{},</span></span>
+<span id="cb7-32"><a href="#cb7-32" aria-hidden="true" tabindex="-1"></a>    <span class="va">booleans</span> <span class="op">=</span> <span class="op">{},</span></span>
+<span id="cb7-33"><a href="#cb7-33" aria-hidden="true" tabindex="-1"></a>  <span class="op">},</span></span>
+<span id="cb7-34"><a href="#cb7-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-35"><a href="#cb7-35" aria-hidden="true" tabindex="-1"></a>  <span class="va">colors</span> <span class="op">=</span> <span class="op">{</span></span>
+<span id="cb7-36"><a href="#cb7-36" aria-hidden="true" tabindex="-1"></a>    <span class="va">bg</span> <span class="op">=</span> <span class="st">&quot;#0e0e0e&quot;</span><span class="op">,</span></span>
+<span id="cb7-37"><a href="#cb7-37" aria-hidden="true" tabindex="-1"></a>    <span class="va">fg</span> <span class="op">=</span> <span class="st">&quot;#c0bdac&quot;</span><span class="op">,</span></span>
+<span id="cb7-38"><a href="#cb7-38" aria-hidden="true" tabindex="-1"></a>    <span class="va">gray</span> <span class="op">=</span> <span class="st">&quot;#3d3939&quot;</span><span class="op">,</span></span>
+<span id="cb7-39"><a href="#cb7-39" aria-hidden="true" tabindex="-1"></a>    <span class="va">red1</span> <span class="op">=</span> <span class="st">&quot;#cb918c&quot;</span><span class="op">,</span></span>
+<span id="cb7-40"><a href="#cb7-40" aria-hidden="true" tabindex="-1"></a>    <span class="va">red2</span> <span class="op">=</span> <span class="st">&quot;#d17389&quot;</span><span class="op">,</span></span>
+<span id="cb7-41"><a href="#cb7-41" aria-hidden="true" tabindex="-1"></a>    <span class="va">red_dark</span> <span class="op">=</span> <span class="st">&quot;#a95967&quot;</span><span class="op">,</span></span>
+<span id="cb7-42"><a href="#cb7-42" aria-hidden="true" tabindex="-1"></a>    <span class="va">peru</span> <span class="op">=</span> <span class="st">&quot;#cf9653&quot;</span><span class="op">,</span></span>
+<span id="cb7-43"><a href="#cb7-43" aria-hidden="true" tabindex="-1"></a>    <span class="va">tan</span> <span class="op">=</span> <span class="st">&quot;#d4aa99&quot;</span><span class="op">,</span></span>
+<span id="cb7-44"><a href="#cb7-44" aria-hidden="true" tabindex="-1"></a>    <span class="va">opaque</span> <span class="op">=</span> <span class="st">&quot;#c0b592&quot;</span><span class="op">,</span></span>
+<span id="cb7-45"><a href="#cb7-45" aria-hidden="true" tabindex="-1"></a>    <span class="va">brown</span> <span class="op">=</span> <span class="st">&quot;#7a7360&quot;</span><span class="op">,</span></span>
+<span id="cb7-46"><a href="#cb7-46" aria-hidden="true" tabindex="-1"></a>    <span class="va">green</span> <span class="op">=</span> <span class="st">&quot;#61695e&quot;</span><span class="op">,</span></span>
+<span id="cb7-47"><a href="#cb7-47" aria-hidden="true" tabindex="-1"></a>    <span class="va">orange</span> <span class="op">=</span> <span class="st">&quot;#af5f00&quot;</span><span class="op">,</span></span>
+<span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>    <span class="va">yellow</span> <span class="op">=</span> <span class="st">&quot;#d1cd73&quot;</span><span class="op">,</span></span>
+<span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>    <span class="va">purple</span> <span class="op">=</span> <span class="st">&quot;#c273d1&quot;</span><span class="op">,</span></span>
+<span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>    <span class="va">pink</span> <span class="op">=</span> <span class="st">&quot;#d173d1&quot;</span><span class="op">,</span></span>
+<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>    <span class="va">blue</span> <span class="op">=</span> <span class="st">&quot;#6d6db3&quot;</span><span class="op">,</span></span>
+<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>  <span class="op">},</span></span>
+<span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>  <span class="va">overrides</span> <span class="op">=</span> <span class="op">{},</span></span>
+<span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- You can use overrides as table like this</span></span>
+<span id="cb7-56"><a href="#cb7-56" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- overrides = {</span></span>
+<span id="cb7-57"><a href="#cb7-57" aria-hidden="true" tabindex="-1"></a>  <span class="co">--   NonText = { fg = &quot;white&quot; }, -- set NonText fg to white</span></span>
+<span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a>  <span class="co">--   NvimTreeIndentMarker = { link = &quot;NonText&quot; }, -- link to NonText highlight</span></span>
+<span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a>  <span class="co">--   Nothing = {} -- clear highlight of Nothing</span></span>
+<span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- },</span></span>
+<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- Or you can also use it like a function to get color from theme</span></span>
+<span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- overrides = function (colors)</span></span>
+<span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>  <span class="co">--   return {</span></span>
+<span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a>  <span class="co">--     NonText = { fg = colors.white }, -- set NonText fg to white of theme</span></span>
+<span id="cb7-65"><a href="#cb7-65" aria-hidden="true" tabindex="-1"></a>  <span class="co">--   }</span></span>
+<span id="cb7-66"><a href="#cb7-66" aria-hidden="true" tabindex="-1"></a>  <span class="co">-- end,</span></span>
+<span id="cb7-67"><a href="#cb7-67" aria-hidden="true" tabindex="-1"></a>  <span class="co">--</span></span>
+<span id="cb7-68"><a href="#cb7-68" aria-hidden="true" tabindex="-1"></a><span class="op">})</span></span></code></pre></div>
+<blockquote>
+<p>[!NOTE] The above colors config scheme uses the default
+<code>laindark</code> variant, if you are using
+<code>laindark-cold</code> or <code>laindark-soft</code>, the color
+values will be different. Partial palettes are merged over the active
+variant, so include exclusively the colors you want to change.</p>
+</blockquote>
+<h2 id="commands">Commands</h2>
+<table>
+<colgroup>
+<col style="width: 36%" />
+<col style="width: 63%" />
+</colgroup>
+<thead>
+<tr>
+<th>Command</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>:LainDark</code></td>
+<td>report the active variant and options</td>
+</tr>
+<tr>
+<td><code>:LainDark default</code></td>
+<td>load the default variant</td>
+</tr>
+<tr>
+<td><code>:LainDark soft</code></td>
+<td>load the soft variant</td>
+</tr>
+<tr>
+<td><code>:LainDark cold</code></td>
+<td>load the cold variant</td>
+</tr>
+<tr>
+<td><code>:LainDark transparent</code></td>
+<td>toggle the transparent background</td>
+</tr>
+<tr>
+<td><code>:LainDark reload</code></td>
+<td>reapply the colorscheme, handy while tweaking</td>
+</tr>
+</tbody>
+</table>
+<h2 id="lua-api">Lua API</h2>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">lain</span> <span class="op">=</span> <span class="fu">require</span><span class="op">(</span><span class="st">&quot;laindark&quot;</span><span class="op">)</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>load<span class="op">(</span><span class="st">&quot;cold&quot;</span><span class="op">)</span>        <span class="co">-- a variant, or a full colorscheme name</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>variant<span class="op">()</span>           <span class="co">-- &quot;default&quot; | &quot;soft&quot; | &quot;cold&quot;</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>variants<span class="op">()</span>          <span class="co">-- every variant this colorscheme ships</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>theme_name<span class="op">(</span><span class="st">&quot;soft&quot;</span><span class="op">)</span>  <span class="co">-- &quot;laindark-soft&quot;</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>colors<span class="op">()</span>            <span class="co">-- active palette, plus the tones derived from it</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>colors_for<span class="op">(</span><span class="st">&quot;cold&quot;</span><span class="op">)</span>  <span class="co">-- the same, for an arbitrary variant</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>configs<span class="op">()</span>           <span class="co">-- the resolved configuration</span></span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a><span class="va">lain</span><span class="op">.</span>reset<span class="op">()</span>             <span class="co">-- drop every stored user configuration</span></span></code></pre></div>
+<p>On top of the palette keys, a set of tones is derived at load time
+<strong>from the active variant</strong>, so anything built with them
+stays in tune with whichever palette is in use:</p>
+<table>
+<colgroup>
+<col style="width: 66%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Derived</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>diff_add</code> <code>diff_delete</code>
+<code>diff_change</code> <code>diff_text</code></td>
+<td>diff and hunk backgrounds</td>
+</tr>
+<tr>
+<td><code>error_fg</code> <code>error_bg</code> <code>warn_bg</code>
+<code>info_bg</code> <code>hint_bg</code> <code>ok_bg</code></td>
+<td>diagnostics</td>
+</tr>
+<tr>
+<td><code>reference</code> <code>inlay_bg</code></td>
+<td>LSP references and inlay hints</td>
+</tr>
+<tr>
+<td><code>indent</code> <code>indent_scope</code></td>
+<td>indent guides</td>
+</tr>
+<tr>
+<td><code>border</code> <code>scrollbar</code> <code>selection</code>
+<code>accent</code> <code>dim</code> <code>dim_bg</code></td>
+<td>assorted UI tones</td>
+</tr>
+</tbody>
+</table>
+<p>The helpers behind them are reusable on their own:</p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">util</span> <span class="op">=</span> <span class="fu">require</span><span class="op">(</span><span class="st">&quot;laindark.util&quot;</span><span class="op">)</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="va">util</span><span class="op">.</span>blend<span class="op">(</span><span class="st">&quot;#ff0000&quot;</span><span class="op">,</span> <span class="st">&quot;#000000&quot;</span><span class="op">,</span> <span class="dv">0.5</span><span class="op">)</span>   <span class="co">-- mix two colors</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="va">util</span><span class="op">.</span>darken<span class="op">(</span><span class="st">&quot;#ff0000&quot;</span><span class="op">,</span> <span class="dv">0.2</span><span class="op">)</span>             <span class="co">-- towards black</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="va">util</span><span class="op">.</span>lighten<span class="op">(</span><span class="st">&quot;#ff0000&quot;</span><span class="op">,</span> <span class="dv">0.2</span><span class="op">)</span>            <span class="co">-- towards white</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="va">util</span><span class="op">.</span>contrast<span class="op">(</span><span class="st">&quot;#ff0000&quot;</span><span class="op">,</span> <span class="st">&quot;#000000&quot;</span><span class="op">)</span>     <span class="co">-- WCAG contrast ratio</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="va">util</span><span class="op">.</span>min_contrast<span class="op">(</span><span class="va">fg</span><span class="op">,</span> <span class="va">bg</span><span class="op">,</span> <span class="dv">4.5</span><span class="op">)</span>          <span class="co">-- lift fg until it is readable on bg</span></span></code></pre></div>
+<h2 id="plugins">Plugins</h2>
+<h3 id="lualine">Lualine</h3>
+<p>Lualine theme should be automatically configured, if necessary to
+manually config it by any reason, use:</p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">require</span><span class="op">(</span><span class="st">&quot;lualine&quot;</span><span class="op">).</span>setup<span class="op">({</span> <span class="va">options</span> <span class="op">=</span> <span class="op">{</span> <span class="va">theme</span> <span class="op">=</span> <span class="st">&quot;laindark&quot;</span> <span class="op">}</span> <span class="op">})</span></span></code></pre></div>
+<blockquote>
+<p>[!NOTE] A lualine theme ships for each variant
+(<code>laindark</code>, <code>laindark-soft</code> and
+<code>laindark-cold</code>), so <code>theme = "auto"</code> resolves
+whichever one is loaded. The plain <code>laindark</code> theme follows
+the active variant on its own.</p>
+</blockquote>
+<h2 id="color-palettes">Color Palettes</h2>
+<ul>
+<li><details>
+<summary>
+Lain Dark
+</summary>
+<figure>
+<img src=".assets/laindark_palette.png" alt="Lain Dark Palette" />
+<figcaption aria-hidden="true">Lain Dark Palette</figcaption>
+</figure>
+</details></li>
+<li><details>
+<summary>
+Lain Dark Soft
+</summary>
+<figure>
+<img src=".assets/laindark-soft_palette.png"
+alt="Lain Dark Soft Palette" />
+<figcaption aria-hidden="true">Lain Dark Soft Palette</figcaption>
+</figure>
+</details></li>
+<li><details>
+<summary>
+Lain Dark Cold
+</summary>
+<figure>
+<img src=".assets/laindark-cold_palette.png"
+alt="Lain Dark Cold Palette" />
+<figcaption aria-hidden="true">Lain Dark Cold Palette</figcaption>
+</figure>
+</details></li>
+</ul>
+<h2 id="extras">Extras</h2>
+<p>The <code>extra/</code> directory ships the theme for things outside
+Neovim. Every file there is generated from the same palettes as the
+colorscheme, so they never drift apart.</p>
+<table>
+<colgroup>
+<col style="width: 32%" />
+<col style="width: 68%" />
+</colgroup>
+<thead>
+<tr>
+<th>File</th>
+<th>For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>md_laindark*.css</code></td>
+<td>Markdown body theme, GitHub structure</td>
+</tr>
+<tr>
+<td><code>hl_laindark*.css</code></td>
+<td>Code block theme, highlight.js and pandoc classes</td>
+</tr>
+<tr>
+<td><code>preview.md</code></td>
+<td>A document exercising every styled element</td>
+</tr>
+</tbody>
+</table>
+<h3 id="markdown-preview.nvim">markdown-preview.nvim</h3>
+<div class="sourceCode" id="cb11"><pre
+class="sourceCode lua"><code class="sourceCode lua"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="kw">local</span> <span class="va">extra</span> <span class="op">=</span> <span class="va">vim</span><span class="op">.</span><span class="va">fn</span><span class="op">.</span>stdpath<span class="op">(</span><span class="st">&quot;data&quot;</span><span class="op">)</span> <span class="op">..</span> <span class="st">&quot;/plugged/lain-dark.nvim/extra&quot;</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="va">vim</span><span class="op">.</span><span class="va">g</span><span class="op">.</span><span class="va">mkdp_markdown_css</span> <span class="op">=</span> <span class="va">extra</span> <span class="op">..</span> <span class="st">&quot;/md_laindark.css&quot;</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="va">vim</span><span class="op">.</span><span class="va">g</span><span class="op">.</span><span class="va">mkdp_highlight_css</span> <span class="op">=</span> <span class="va">extra</span> <span class="op">..</span> <span class="st">&quot;/hl_laindark.css&quot;</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="va">vim</span><span class="op">.</span><span class="va">g</span><span class="op">.</span><span class="va">mkdp_theme</span> <span class="op">=</span> <span class="st">&quot;dark&quot;</span></span></code></pre></div>
+<p>Swap in <code>_soft</code> or <code>_cold</code> to match the variant
+you run. Open <code>extra/preview.md</code> with
+<code>:MarkdownPreview</code> to see every element at once.</p>
+<h3 id="other-renderers">Other renderers</h3>
+<p>The Markdown theme expects the content inside a
+<code>.markdown-body</code> element, the same convention as <a
+href="https://github.com/sindresorhus/github-markdown-css">github-markdown-css</a>,
+so it drops into pandoc, Quarto or any static site that follows it:</p>
+<div class="sourceCode" id="cb12"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pandoc</span> README.md <span class="at">-s</span> <span class="at">--css</span> extra/md_laindark.css <span class="at">--css</span> extra/hl_laindark.css <span class="dt">\</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">-o</span> out.html <span class="at">--metadata</span> title=<span class="st">&quot;Lain Dark&quot;</span></span></code></pre></div>
+<p>The highlight theme covers both highlight.js <code>.hljs-*</code>
+classes and the skylighting <code>.sourceCode</code> classes pandoc
+emits, so code blocks are colored either way.</p>
+<h4 id="markdown">Markdown</h4>
+<p>Defined at <a
+href="extra/md_ipe_midnight.css">md_ipe_midnight.css</a> and its
+variants.</p>
+<ul>
+<li><details>
+<summary>
+Default
+</summary>
+<figure>
+<img src=".assets/md_ipe_midnight_preview.png"
+alt="markdown_ipe_midnight" />
+<figcaption aria-hidden="true">markdown_ipe_midnight</figcaption>
+</figure>
+</details></li>
+<li><details>
+<summary>
+Soft
+</summary>
+<figure>
+<img src=".assets/md_ipe_midnight_soft_preview.png"
+alt="markdown_ipe_midnight_soft" />
+<figcaption aria-hidden="true">markdown_ipe_midnight_soft</figcaption>
+</figure>
+</details></li>
+<li><details>
+<summary>
+Cold
+</summary>
+<figure>
+<img src=".assets/md_ipe_midnight_cold_preview.png"
+alt="markdown_ipe_midnight_cold" />
+<figcaption aria-hidden="true">markdown_ipe_midnight_cold</figcaption>
+</figure>
+</details></li>
+</ul>
+<blockquote>
+<p>[!NOTE] The markdown rendering in the images above was done through
+<a
+href="https://github.com/iamcco/markdown-preview.nvim">markdown-preview.nvim</a>.</p>
+</blockquote>
+<h3 id="regenerating">Regenerating</h3>
+<p>The three variants share one template each, and only their
+<code>:root</code> block differs:</p>
+<div class="sourceCode" id="cb13"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="ex">nvim</span> <span class="at">-l</span> extra/generate.lua           <span class="co"># rewrite the CSS from the palettes</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="ex">nvim</span> <span class="at">-l</span> extra/generate.lua <span class="at">--check</span>   <span class="co"># fail if a file is out of date</span></span></code></pre></div>
+<p>Edit <code>extra/templates/markdown.css</code> or
+<code>extra/templates/highlight.css</code> and regenerate, never the
+generated files themselves.</p>
+<h2 id="development">Development</h2>
+<p>The test suite loads every variant, checks that the palettes stay in
+sync, and verifies that no highlight group references a color that does
+not exist:</p>
+<div class="sourceCode" id="cb14"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="ex">nvim</span> <span class="at">-l</span> tests/run.lua</span></code></pre></div>
+<p>The suite also checks that the CSS in <code>extra/</code> still
+matches the palettes, so changing a color without regenerating fails the
+build.</p>
+<p>Formatting follows <a
+href="https://github.com/JohnnyMorganz/StyLua">stylua</a>:</p>
+<div class="sourceCode" id="cb15"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="ex">stylua</span> colors lua plugin tests extra</span></code></pre></div>
+</body>
+</html>

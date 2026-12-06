@@ -1,0 +1,493 @@
+/*
+Lain Dark Soft -- highlight.js theme
+
+Generated from lua/laindark/palette-soft.lua by extra/generate.lua.
+Do not edit by hand: edit the palette, or extra/templates/highlight.css, then run:
+
+    nvim -l extra/generate.lua
+
+Based on github-markdown-css (https://github.com/sindresorhus/github-markdown-css).
+*/
+
+:root {
+  --accent: #be9568;
+  --alert-caution: #322b2c;
+  --alert-caution-fg: #c08693;
+  --alert-important: #2e292f;
+  --alert-important-fg: #b381bc;
+  --alert-note: #29292f;
+  --alert-note-fg: #8f8db2;
+  --alert-tip: #2a2b2a;
+  --alert-tip-fg: #90948f;
+  --alert-warning: #322922;
+  --alert-warning-fg: #b78c65;
+  --badge-bg: #3a3838;
+  --badge-fg: #b7af98;
+  --bg: #202020;
+  --blockquote-border: #3a3838;
+  --blue: #6e6c9b;
+  --blue-fg: #8f8db2;
+  --border: #3a3838;
+  --brown: #757063;
+  --brown-fg: #959086;
+  --code-bg: #323131;
+  --code-doc: #959086;
+  --code-error: #bd808d;
+  --code-fg: #c5a89c;
+  --code-link: #8f8db2;
+  --code-meta: #ad848a;
+  --color-caution: #c08693;
+  --color-important: #b381bc;
+  --color-note: #8f8db2;
+  --color-tip: #90948f;
+  --color-warning: #b78c65;
+  --cursorline-nc: #2e2d2d;
+  --diff-add: #323331;
+  --diff-change: #29282e;
+  --diff-delete: #352c2e;
+  --diff-text: #413124;
+  --dim: #65645f;
+  --dim-bg: #161616;
+  --err-bg: #382e30;
+  --err-border: #955f67;
+  --err-fg: #b97987;
+  --error-bg: #382e30;
+  --error-fg: #b97987;
+  --fg: #b9b7ac;
+  --fg-muted: #959086;
+  --gray: #3a3838;
+  --green: #60655e;
+  --green-fg: #90948f;
+  --hint-bg: #292a29;
+  --indent: #755375;
+  --indent-scope: #9d632e;
+  --info-bg: #342d35;
+  --inlay-bg: #30292f;
+  --link: #8987ae;
+  --match: #be9568;
+  --ok: #60655e;
+  --ok-bg: #2b2b31;
+  --opaque: #b7af98;
+  --orange: #9d632e;
+  --orange-fg: #b3865d;
+  --panel: #292828;
+  --peru: #be9568;
+  --pink: #bb7cba;
+  --purple: #af7ab8;
+  --red1: #b9918d;
+  --red2: #b97987;
+  --red-dark: #955f67;
+  --red-dark-fg: #ad848a;
+  --reference: #423644;
+  --scroll-thumb: #48394b;
+  --scroll-thumb-hover: #af7ab8;
+  --scrollbar: #48394b;
+  --selection: #3a3838;
+  --stroke: #3a3838;
+  --surface: #292828;
+  --table-border: #3a3838;
+  --table-head: #323131;
+  --table-row: #202020;
+  --table-row-alt: #292828;
+  --table-stripe: #292828;
+  --tan: #c5a89c;
+  --warn-bg: #322922;
+  --yellow: #cac589;
+}
+
+/*
+Class names follow highlight.js v11 (https://highlightjs.readthedocs.io/en/latest/css-classes-reference.html).
+Colors mirror the tree-sitter captures of the Neovim theme, so a code block reads the same in the
+editor and in the preview.
+*/
+
+.hljs {
+  display: block;
+  padding: 1rem;
+  overflow-x: auto;
+  color: var(--fg);
+  background: var(--surface);
+  border-radius: 6px;
+}
+
+/* Comments -- @comment */
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--brown-fg);
+  font-style: italic;
+}
+
+.hljs-doctag {
+  color: var(--code-doc);
+  font-style: italic;
+}
+
+/* Keywords -- @keyword */
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: var(--orange-fg);
+}
+
+.hljs-keyword.hljs-function,
+.hljs-title.function_ .hljs-keyword {
+  color: var(--orange-fg);
+}
+
+.hljs-operator {
+  color: var(--fg);
+}
+
+.hljs-punctuation {
+  color: var(--fg);
+}
+
+/* Literals -- @constant, @number, @boolean */
+
+.hljs-literal {
+  color: var(--orange-fg);
+}
+
+.hljs-number {
+  color: var(--red1);
+}
+
+.hljs-constant,
+.hljs-variable.constant_ {
+  color: var(--tan);
+}
+
+/* Strings -- @string */
+
+.hljs-string {
+  color: var(--red2);
+}
+
+.hljs-char.escape_ {
+  color: var(--peru);
+}
+
+.hljs-regexp {
+  color: var(--green-fg);
+}
+
+.hljs-symbol,
+.hljs-bullet {
+  color: var(--tan);
+}
+
+.hljs-formula {
+  color: var(--red1);
+}
+
+/* Functions and types -- @function, @type */
+
+.hljs-title,
+.hljs-title.function_,
+.hljs-section {
+  color: var(--fg);
+}
+
+.hljs-title.function_.invoke__ {
+  color: var(--fg);
+}
+
+.hljs-title.class_,
+.hljs-class .hljs-title {
+  color: var(--opaque);
+}
+
+.hljs-title.class_.inherited__ {
+  color: var(--opaque);
+}
+
+.hljs-type {
+  color: var(--opaque);
+}
+
+.hljs-built_in,
+.hljs-builtin-name {
+  color: var(--peru);
+}
+
+/* Variables -- @variable */
+
+.hljs-variable,
+.hljs-template-variable {
+  color: var(--fg);
+}
+
+.hljs-variable.language_ {
+  color: var(--peru);
+  font-style: italic;
+}
+
+.hljs-params {
+  color: var(--tan);
+}
+
+.hljs-property {
+  color: var(--opaque);
+}
+
+/* Markup and tags -- @tag */
+
+.hljs-tag {
+  color: var(--red1);
+}
+
+.hljs-name {
+  color: var(--tan);
+}
+
+.hljs-attr {
+  color: var(--tan);
+}
+
+.hljs-attribute {
+  color: var(--opaque);
+}
+
+.hljs-selector-id {
+  color: var(--fg);
+}
+
+.hljs-selector-class {
+  color: var(--opaque);
+}
+
+.hljs-selector-attr,
+.hljs-selector-pseudo {
+  color: var(--opaque);
+}
+
+/* Preprocessor -- @keyword.directive */
+
+.hljs-meta {
+  color: var(--red1);
+}
+
+.hljs-meta .hljs-keyword,
+.hljs-meta-keyword {
+  color: var(--code-meta);
+}
+
+.hljs-meta .hljs-string,
+.hljs-meta-string {
+  color: var(--red2);
+}
+
+/* Prose -- @markup */
+
+.hljs-emphasis {
+  color: var(--opaque);
+  font-style: italic;
+}
+
+.hljs-strong {
+  color: var(--yellow);
+  font-weight: bold;
+}
+
+.hljs-strikethrough {
+  color: var(--brown-fg);
+  text-decoration: line-through;
+}
+
+.hljs-link {
+  color: var(--code-link);
+  text-decoration: underline;
+}
+
+.hljs-code {
+  color: var(--code-doc);
+}
+
+/* Diffs -- @diff */
+
+.hljs-addition {
+  color: var(--green-fg);
+  background-color: var(--diff-add);
+}
+
+.hljs-deletion {
+  color: var(--red2);
+  background-color: var(--diff-delete);
+}
+
+/* Diagnostics */
+
+.hljs-error {
+  color: var(--code-error);
+}
+
+.hljs-warning {
+  color: var(--orange-fg);
+}
+
+/* Line numbers, when the highlightjs-line-numbers plugin is in use */
+
+.hljs-ln-numbers {
+  padding-right: 1rem;
+  color: var(--brown-fg);
+  text-align: right;
+  vertical-align: top;
+  user-select: none;
+}
+
+.hljs-ln-code {
+  padding-left: .5rem;
+}
+
+@media print {
+  .hljs {
+    color: #000000;
+    background: #f2f2f2;
+    border: 1px solid #cccccc;
+  }
+
+  .hljs-comment,
+  .hljs-quote {
+    color: #6a6a6a;
+  }
+}
+
+/*
+Skylighting classes, as emitted by pandoc and quarto (`--highlight-style`). Scoped to
+.sourceCode so the very short class names cannot leak into the rest of the page.
+*/
+
+.sourceCode,
+pre.sourceCode,
+div.sourceCode {
+  color: var(--fg);
+  background: var(--surface);
+  border-radius: 6px;
+}
+
+div.sourceCode {
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+div.sourceCode pre.sourceCode {
+  padding: 0;
+}
+
+.sourceCode .co,
+.sourceCode .cv {
+  color: var(--brown-fg);
+  font-style: italic;
+}
+
+.sourceCode .do,
+.sourceCode .an {
+  color: var(--code-doc);
+  font-style: italic;
+}
+
+.sourceCode .kw {
+  color: var(--orange-fg);
+}
+
+.sourceCode .cf {
+  color: var(--orange-fg);
+}
+
+.sourceCode .op {
+  color: var(--fg);
+}
+
+.sourceCode .dt {
+  color: var(--opaque);
+}
+
+.sourceCode .bu {
+  color: var(--peru);
+}
+
+.sourceCode .fu {
+  color: var(--fg);
+}
+
+.sourceCode .va {
+  color: var(--fg);
+}
+
+.sourceCode .at {
+  color: var(--tan);
+}
+
+.sourceCode .cn {
+  color: var(--tan);
+}
+
+.sourceCode .dv,
+.sourceCode .bn {
+  color: var(--red1);
+}
+
+.sourceCode .fl {
+  color: var(--red1);
+}
+
+.sourceCode .ch {
+  color: var(--green-fg);
+}
+
+.sourceCode .st,
+.sourceCode .vs {
+  color: var(--red2);
+}
+
+.sourceCode .ss {
+  color: var(--code-error);
+}
+
+.sourceCode .sc {
+  color: var(--peru);
+}
+
+.sourceCode .im {
+  color: var(--red1);
+}
+
+.sourceCode .pp {
+  color: var(--red1);
+}
+
+.sourceCode .ex {
+  color: var(--opaque);
+}
+
+.sourceCode .ot {
+  color: var(--tan);
+}
+
+.sourceCode .re {
+  color: var(--brown-fg);
+}
+
+.sourceCode .al {
+  color: var(--code-error);
+  font-weight: bold;
+}
+
+.sourceCode .er {
+  color: var(--code-error);
+  text-decoration: underline;
+}
+
+.sourceCode .wa {
+  color: var(--orange-fg);
+}
+
+.sourceCode .in {
+  color: var(--blue-fg);
+}
+
+.sourceCode a.sourceLine::before {
+  color: var(--brown-fg);
+}
